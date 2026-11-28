@@ -1,9 +1,10 @@
 # WORKSHOP-3-Canny-Edge-Detection
-## Aim
+
+## AIM
 
  To implement the Canny Edge Detection algorithm on a sample image and detect the important edges present in the image.
 
-## Requirements
+## SOFTWARE REQUIRMENTS
 
 Python
 
@@ -13,7 +14,7 @@ NumPy
 
 Matplotlib
 
-## Algorithm
+## ALGORITHM
 
 ### Step 1  Read the input image
 Read the sample image using OpenCV.
@@ -47,7 +48,10 @@ Connect weak edges to strong edges if they are related. Weak edges that are not 
 
 The remaining pixels form the final Canny edge map.
 
-## Program
+## PROGRAM
+
+### DEVELOPED BY : DIVYA PRIYA S
+### REGISTER NO : 212225240037
 ```
 import cv2
 import matplotlib.pyplot as plt
