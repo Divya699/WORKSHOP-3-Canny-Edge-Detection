@@ -67,11 +67,11 @@ plt.show()
 ```
 ## OUTPUT
 
-## ORIGINAL IMAGE
+### ORIGINAL IMAGE
 
 <img width="315" height="586" alt="image" src="https://github.com/user-attachments/assets/9740ea1f-d39c-4edb-aa3a-a4afbd621329" />
 
-## CANNY EDGE DETECTION
+### CANNY EDGE DETECTION
 
 <img width="430" height="737" alt="image" src="https://github.com/user-attachments/assets/0ec39253-d09d-4447-9e0a-b26a6c2ef14d" />
 
